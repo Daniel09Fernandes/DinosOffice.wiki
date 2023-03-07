@@ -6,6 +6,7 @@
 #######################  PT-BR: #################################
 
 Videos in PT-BR:
+
 [Vídeo mostrando a DEMO do componente (CALC)](https://youtu.be/h7zw9C2DdY8)
 
 [Vídeo mostrando a DEMO do componente (Writer)](https://youtu.be/_ZRrvGY9lJQ)
@@ -21,12 +22,13 @@ https://github.com/flrizzato/EmbarcaderoConference/blob/master/2022/ia_iot_inova
 
 #######################  EN-US  #################################
 
-Video in English
+Video in English:
+
 [This is my presentation at DelphiCom 2023:](https://www.youtube.com/watch?v=BQXzlhrIzSM) 
 
-[Video Demo Calc:](https://youtu.be/BQXzlhrIzSM?t=679) 
+[Video Demo Calc](https://youtu.be/BQXzlhrIzSM?t=679) 
 
-[Video Demo Writer:](https://youtu.be/BQXzlhrIzSM?t=1152) 
+[Video Demo Writer](https://youtu.be/BQXzlhrIzSM?t=1152) 
 
 
 ###################################################################
