@@ -1,22 +1,19 @@
-[Welcome to the Component_DinosOffice wiki!]
+# Welcome to the DinosOffice wiki!
 
-Links by DinosDev
+### Links by DinosDev
 https://linktr.ee/DinosDev 
 
-#######################  EN-US  #################################
+***
+### Video in English:
 
-Video in English:
-
-[This is my presentation at DelphiCom 2023:](https://www.youtube.com/watch?v=BQXzlhrIzSM) 
+[This is my presentation at DelphiCon 2023:](https://www.youtube.com/watch?v=BQXzlhrIzSM) 
 
 [Video Demo Calc](https://youtu.be/BQXzlhrIzSM?t=679) 
 
 [Video Demo Writer](https://youtu.be/BQXzlhrIzSM?t=1152) 
 
-
-#######################  PT-BR: #################################
-
-Videos in PT-BR:
+***
+### Videos in PT-BR:
 
 [Vídeo mostrando a DEMO do componente (CALC)](https://youtu.be/h7zw9C2DdY8)
 
@@ -30,5 +27,4 @@ https://github.com/flrizzato/EmbarcaderoConference/blob/master/2022/ia_iot_inova
 
 E aqui os vídeo que foram utilizados na palestra.
 https://github.com/flrizzato/EmbarcaderoConference/blob/master/2022/ia_iot_inovacao/45-DanielFernandes.video.zip
-
-###################################################################
+***
