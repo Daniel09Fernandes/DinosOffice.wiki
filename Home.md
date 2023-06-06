@@ -1,6 +1,7 @@
-###################################################################
-
 [Welcome to the Component_DinosOffice wiki!]
+
+Links by DinosDev
+https://linktr.ee/DinosDev 
 
 #######################  EN-US  #################################
 
