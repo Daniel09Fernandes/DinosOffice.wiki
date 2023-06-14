@@ -35,6 +35,28 @@ function getValue: string;
 
 Obtém o valor do texto atualmente selecionado no documento.
 
+**Utilizando a uOpenOfficeHelper**
+
+function setUnderline(aUnderline: boolean): TOpenOffice_writer;
+
+Define o sublinhado para linha.
+
+function setBold(aBold: boolean): TOpenOffice_writer;
+
+Define o negrito. 
+
+function setFontHeight(aFontHeight: integer): TOpenOffice_writer;
+
+Define o tamanho da fonte.
+
+function setColorText(aColor: TOpenColor) : TOpenOffice_writer;
+
+Define a cor do texto.
+
+function setFontName(aFont : string): TOpenOffice_writer;
+
+Define o nome da fonte.
+
 ### 3. Utilização
 Para utilizar a classe TOpenOffice_writer, siga os passos abaixo:
 
@@ -104,6 +126,28 @@ Sets the value of a text to be inserted in the document.
 function getValue: string;
 
 Retrieves the value of the currently selected text in the document.
+
+**uses uOpenOfficeHelper**
+
+function setUnderline(aUnderline: boolean): TOpenOffice_writer;
+
+Sets underline for line.
+
+function setBold(aBold: boolean): TOpenOffice_writer;
+
+Defines bold.
+
+function setFontHeight(aFontHeight: integer): TOpenOffice_writer;
+
+Sets the font size.
+
+function setColorText(aColor: TOpenColor) : TOpenOffice_writer;
+
+Sets the text color.
+
+function setFontName(aFont : string): TOpenOffice_writer;
+
+Sets the font name.
 
 ### 3. Usage
 To use the TOpenOffice_writer class, follow the steps below:
